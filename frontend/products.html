@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Products | Noor Foods</title>
+    <meta name="theme-color" content="#f6f1e7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="store.css" />
+    <!-- After store.css so Tailwind colour classes win over the default status colour. -->
+    <link rel="stylesheet" href="tailwind.css" />
+    <script src="fx.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+
+  <body class="page-records">
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html"><span class="brand-mark">N</span><span>Noor Foods</span></a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="categories.html">Categories</a>
+          <a href="products.html" aria-current="page">Products</a>
+          <a href="orders.html">Orders</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Catalogue</p>
+        <h1>Products</h1>
+        <p>Everything on the shelves, with prices and live stock levels.</p>
+      </div>
+    </div>
+
+    <main class="wrap records-main">
+      <section id="products" class="records" data-records>
+        <form data-title="New product">
+          <label>Product name<input name="name" minlength="2" placeholder="e.g. Basmati rice 5 kg" required /></label>
+          <label>SKU<input name="sku" minlength="3" placeholder="RIC-010" required /></label>
+          <label>Category<select name="category_id" required></select></label>
+          <div class="row">
+            <label>Supplier ID<input name="supplier_id" type="number" min="1" required /></label>
+            <label>Stock<input name="stock_quantity" type="number" min="0" value="0" required /></label>
+          </div>
+          <label>Price (PKR)<input name="unit_price" type="number" min=".01" step=".01" placeholder="0.00" required /></label>
+          <button>Add product</button>
+        </form>
+        <p role="status">Loading products…</p>
+        <ul></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span><strong>Noor Foods</strong> · Fresh groceries, delivered across Pakistan</span>
+        <span>Prices in PKR</span>
+      </div>
+    </footer>
+  </body>
+</html>

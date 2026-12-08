@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Noor Foods · Fresh groceries, delivered</title>
+    <meta name="description" content="Noor Foods: premium groceries, spices and dry fruits with live stock, delivered across Pakistan." />
+    <meta name="theme-color" content="#f6f1e7" />
+    <script>document.documentElement.classList.add("js");</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="store.css" />
+    <link rel="stylesheet" href="tailwind.css" />
+    <script src="fx.js" defer></script>
+    <script src="app.js" defer></script>
+    <script src="home.js" defer></script>
+  </head>
+
+  <body class="page-home">
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html"><span class="brand-mark">N</span><span>Noor Foods</span></a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="categories.html">Categories</a>
+          <a href="products.html">Products</a>
+          <a href="orders.html">Orders</a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="home-hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <div class="hero-panel">
+          <div class="hero-copy" data-reveal>
+            <p class="eyebrow">Premium groceries · Delivered across Pakistan</p>
+            <h1 id="hero-title">The finest pantry, <span class="accent-text">delivered fresh.</span></h1>
+            <p class="lede">
+              Rice, spices, dry fruits and everyday staples, with live stock on every shelf and honest prices in
+              rupees.
+            </p>
+            <div class="cta">
+              <a class="btn accent" href="products.html">Explore products</a>
+              <a class="btn on-dark" href="orders.html">View orders</a>
+            </div>
+            <dl class="stats">
+              <div><dt>Products</dt><dd data-stat="products">—</dd></div>
+              <div><dt>Aisles</dt><dd data-stat="categories">—</dd></div>
+              <div><dt>In stock now</dt><dd data-stat="in-stock">—</dd></div>
+            </dl>
+          </div>
+
+          <!-- A still-life of real products, filled in by home.js. Decorative: the same
+               products are listed under "Featured products" below. -->
+          <div class="hero-showcase" aria-hidden="true">
+            <div class="showcase-ring"></div>
+            <article class="showcase-card is-main" data-slot="0"></article>
+            <article class="showcase-card is-top" data-slot="1"></article>
+            <article class="showcase-card is-bottom" data-slot="2"></article>
+            <span class="hero-chip is-live"><i></i>Live stock</span>
+            <span class="hero-chip is-price">Prices in PKR</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="home-section" aria-labelledby="featured-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow">Fresh on the shelves</p>
+              <h2 id="featured-title">Featured products</h2>
+            </div>
+            <a class="text-link" href="products.html">See all products →</a>
+          </div>
+          <p class="home-status" id="featured-status" role="status" hidden></p>
+          <div class="card-grid" id="featured">
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+            <div class="skeleton"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-section" aria-labelledby="aisles-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow">Browse by aisle</p>
+              <h2 id="aisles-title">Every aisle, one place</h2>
+            </div>
+            <a class="text-link" href="categories.html">Manage categories →</a>
+          </div>
+          <div class="aisle-grid" id="aisles"></div>
+        </div>
+      </section>
+
+      <section class="home-section" aria-labelledby="promise-title">
+        <div class="wrap">
+          <div class="section-head" data-reveal>
+            <div>
+              <p class="eyebrow">The Noor promise</p>
+              <h2 id="promise-title">Why shoppers choose us</h2>
+            </div>
+          </div>
+          <div class="promise-grid">
+            <article class="promise" data-tilt="8" data-reveal>
+              <span class="tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 16-9 0 12-4 16-9 16Z" /><path d="M4 21c3-6 7-9 12-11" /></svg>
+              </span>
+              <h3>Hand-picked quality</h3>
+              <p>Staples, spices and dry fruits chosen for freshness, from suppliers we know by name.</p>
+            </article>
+            <article class="promise" data-tilt="8" data-reveal>
+              <span class="tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4" /></svg>
+              </span>
+              <h3>Live stock levels</h3>
+              <p>What you see is what’s on the shelf. Every order updates stock the moment it’s placed.</p>
+            </article>
+            <article class="promise" data-tilt="8" data-reveal>
+              <span class="tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7" /><circle cx="7" cy="18" r="2" /><circle cx="17" cy="18" r="2" /></svg>
+              </span>
+              <h3>Delivered nationwide</h3>
+              <p>From our shelves to your door, across Pakistan, with every order tracked from pending to delivered.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span><strong>Noor Foods</strong> · Fresh groceries, delivered across Pakistan</span>
+        <span>Prices in PKR</span>
+      </div>
+    </footer>
+  </body>
+</html>

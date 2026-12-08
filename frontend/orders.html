@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recent orders | Noor Foods</title>
+    <meta name="theme-color" content="#f6f1e7" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="store.css" />
+    <!-- After store.css so Tailwind colour classes win over the default status colour. -->
+    <link rel="stylesheet" href="tailwind.css" />
+    <script src="fx.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+
+  <body class="page-records">
+    <header class="site-header">
+      <div class="wrap">
+        <a class="brand" href="index.html"><span class="brand-mark">N</span><span>Noor Foods</span></a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="index.html">Home</a>
+          <a href="categories.html">Categories</a>
+          <a href="products.html">Products</a>
+          <a href="orders.html" aria-current="page">Orders</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Order desk</p>
+        <h1>Recent orders</h1>
+        <p>The latest 50 orders. Place a new one and stock updates instantly.</p>
+      </div>
+    </div>
+
+    <main class="wrap records-main">
+      <section id="orders" class="records" data-records>
+        <form data-title="Place an order">
+          <label>Customer ID<input name="customer_id" type="number" min="1" required /></label>
+          <label>Product<select name="product_id" required></select></label>
+          <label>Quantity<input name="quantity" type="number" min="1" value="1" required /></label>
+          <button>Place order</button>
+        </form>
+        <p role="status">Loading orders…</p>
+        <ul></ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span><strong>Noor Foods</strong> · Fresh groceries, delivered across Pakistan</span>
+        <span>Prices in PKR</span>
+      </div>
+    </footer>
+  </body>
+</html>
